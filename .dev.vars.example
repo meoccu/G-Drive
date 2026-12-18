@@ -1,0 +1,5 @@
+# 本地开发机密配置（复制本文件为 .dev.vars 后填入真实值，切勿提交到 Git）
+ADMIN_PASSWORD=change-me-strong-password
+MASTER_KEY=replace-with-random-32-byte-secret-string
+GOOGLE_CLIENT_ID=your-google-oauth-client-id.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=your-google-oauth-client-secret
